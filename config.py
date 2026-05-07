@@ -1,0 +1,24 @@
+from pathlib import Path
+
+
+BASE_DIR = Path(__file__).resolve().parent
+DATA_DIR = BASE_DIR / "data"
+OUTPUTS_DIR = BASE_DIR / "outputs"
+FORECASTS_DIR = OUTPUTS_DIR / "forecasts"
+PLOTS_DIR = OUTPUTS_DIR / "plots"
+MODELS_DIR = OUTPUTS_DIR / "models"
+METRICS_DIR = OUTPUTS_DIR / "metrics"
+
+DATA_FILE = DATA_DIR / "sales.xlsx"
+BEST_MODELS_FILE = METRICS_DIR / "best_models.json"
+ALL_METRICS_FILE = METRICS_DIR / "all_metrics.json"
+
+FORECAST_HORIZON = 56
+MIN_TRAIN_POINTS = 120
+LAG_WINDOWS = [1, 7, 30]
+ROLLING_WINDOWS = [7, 30]
+LSTM_SEQUENCE_LENGTH = 30
+LSTM_EPOCHS = 8
+LSTM_BATCH_SIZE = 16
+RANDOM_SEED = 42
+DRY_RUN_DEFAULT_STATE = None

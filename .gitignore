@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pkl
+*.h5
+.env
+venv/
+outputs/models/
+outputs/plots/
+outputs/forecasts/
+outputs/metrics/
+.idea/
+.vscode/
